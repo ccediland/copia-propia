@@ -1,0 +1,23 @@
+{
+ "anterior": {
+  "archivos": {
+   ".gitattributes": null
+  },
+  "commit": "e24645a8855d4b3c078caf76da65d5b979b633dd",
+  "version": null
+ },
+ "archivos": {
+  ".gitattributes": "32d033d4637cfeb4885fd035585937a1f10f0b71141ea4833b0c3f666024d016"
+ },
+ "esquema": 1,
+ "fuente": {
+  "commit": null,
+  "fecha": "2026-06-25T16:27:26-06:00",
+  "repo": null
+ },
+ "huellas": {
+  ".gitattributes": "6a723f4a3a2f178064fe1133052a4124b89c3eab"
+ },
+ "pieza": "plantilla-gitattributes",
+ "version": "b83264bc47fa"
+}
